@@ -1,0 +1,65 @@
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.address`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.address` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.automotive`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.automotive` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.bank`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:88 faker.factory: Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.barcode`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.barcode` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.color`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.color` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.company`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.company` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.credit_card` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.currency`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.currency` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.date_time`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.date_time` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.geo`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.geo` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.internet`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.internet` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.isbn`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.isbn` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.job`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.job` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.lorem`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.lorem` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.misc`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.misc` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.passport`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.passport` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.person`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.person` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.phone_number` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] factory.py:78 faker.factory: Looking for locale `en_US` in provider `faker.providers.ssn`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:97 faker.factory: Provider `faker.providers.ssn` has been localized to `en_US`.
+2025-12-30 17:37:47 [   DEBUG] factory.py:108 faker.factory: Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+2025-12-30 17:37:47 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:49 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /users HTTP/1.1" 200 1847
+2025-12-30 17:37:49 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:50 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /users/1 HTTP/1.1" 200 None
+2025-12-30 17:37:50 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:51 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /users/1/posts HTTP/1.1" 200 1002
+2025-12-30 17:37:51 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:52 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 116
+2025-12-30 17:37:52 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:53 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "PUT /posts/1 HTTP/1.1" 200 None
+2025-12-30 17:37:53 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:55 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "DELETE /posts/1 HTTP/1.1" 200 None
+2025-12-30 17:37:55 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:56 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /posts/1/comments HTTP/1.1" 200 657
+2025-12-30 17:37:56 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:57 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /posts?userId=1 HTTP/1.1" 200 None
+2025-12-30 17:37:57 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:58 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /users/999 HTTP/1.1" 404 None
+2025-12-30 17:37:58 [   DEBUG] connectionpool.py:1049 urllib3.connectionpool: Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-12-30 17:37:59 [   DEBUG] connectionpool.py:544 urllib3.connectionpool: https://jsonplaceholder.typicode.com:443 "GET /users HTTP/1.1" 200 1847

@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "张三",
+      "username": "zhangsan",
+      "email": "zhangsan@example.com",
+      "phone": "13800138001",
+      "website": "https://zhangsan.com",
+      "address": {
+        "street": "中关村大街1号",
+        "city": "北京",
+        "zipcode": "100000"
+      }
+    },
+    {
+      "id": 2,
+      "name": "李四",
+      "username": "lisi",
+      "email": "lisi@example.com",
+      "phone": "13800138002",
+      "website": "https://lisi.com",
+      "address": {
+        "street": "人民路2号",
+        "city": "上海",
+        "zipcode": "200000"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "userId": 1,
+      "id": 1,
+      "title": "我的第一篇博客",
+      "body": "这是我的第一篇博客文章内容。"
+    }
+  ],
+  "comments": [
+    {
+      "postId": 1,
+      "id": 1,
+      "name": "很好的一篇文章",
+      "email": "commenter@example.com",
+      "body": "这篇文章写得很好，学到了很多。"
+    }
+  ]
+}
